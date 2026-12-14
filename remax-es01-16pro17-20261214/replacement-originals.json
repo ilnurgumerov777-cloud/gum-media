@@ -1,0 +1,21 @@
+{
+  "sku": "ES01 16 Pro/17",
+  "images": [
+    {
+      "name": "03.png",
+      "url": "https://raw.githubusercontent.com/ilnurgumerov777-cloud/gum-media/5c819840f4155eaa594c947b1f25ecd590ea2593/remax-es01-16pro17-20261214/03.png",
+      "sha256": "d37ce8adf02cd51b68252c257973bddecca4aad84fe98910283a5ab353b90bd5",
+      "bytes": 1799757,
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "name": "04.png",
+      "url": "https://raw.githubusercontent.com/ilnurgumerov777-cloud/gum-media/5c819840f4155eaa594c947b1f25ecd590ea2593/remax-es01-16pro17-20261214/04.png",
+      "sha256": "32223a286ebcf5da8f27b5be85c2220c4e575c98698d7447648c4708e70e20f4",
+      "bytes": 1750083,
+      "width": 1086,
+      "height": 1448
+    }
+  ]
+}
