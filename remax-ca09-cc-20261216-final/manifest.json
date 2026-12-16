@@ -1,0 +1,53 @@
+{
+  "sku": "REMAX-CA09-CC",
+  "images": [
+    {
+      "name": "01.png",
+      "url": "https://raw.githubusercontent.com/ilnurgumerov777-cloud/gum-media/28e794cc1fabd176dc844fc41c8a042bb96a65d1/remax-ca09-cc-20261216-final/01.png",
+      "sha256": "72b3b510e465c201d7f3663a4cabe2cefef84244de8a52b7d093786c672977a0",
+      "bytes": 1863342,
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "name": "02.png",
+      "url": "https://raw.githubusercontent.com/ilnurgumerov777-cloud/gum-media/28e794cc1fabd176dc844fc41c8a042bb96a65d1/remax-ca09-cc-20261216-final/02.png",
+      "sha256": "0e0d66abbbea701096383f9a29cca5403eabb6ad42baadd22e831e49bf8f61eb",
+      "bytes": 1711597,
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "name": "03.png",
+      "url": "https://raw.githubusercontent.com/ilnurgumerov777-cloud/gum-media/28e794cc1fabd176dc844fc41c8a042bb96a65d1/remax-ca09-cc-20261216-final/03.png",
+      "sha256": "06aaa72190215d7bbfe7d6e1b68c533415170e27e612c35b5aef5efb5db6e9a0",
+      "bytes": 1958663,
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "name": "04.png",
+      "url": "https://raw.githubusercontent.com/ilnurgumerov777-cloud/gum-media/28e794cc1fabd176dc844fc41c8a042bb96a65d1/remax-ca09-cc-20261216-final/04.png",
+      "sha256": "6f1bf598e13a9d27f14442dd1025ed9da94dd915f2c31c856f0c0d187c22748c",
+      "bytes": 1840157,
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "name": "05.png",
+      "url": "https://raw.githubusercontent.com/ilnurgumerov777-cloud/gum-media/28e794cc1fabd176dc844fc41c8a042bb96a65d1/remax-ca09-cc-20261216-final/05.png",
+      "sha256": "8de811ff786f1a33bb9c092ac6f2be2256687e2a1fae11749d96425b499ffdcb",
+      "bytes": 2204222,
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "name": "06.png",
+      "url": "https://raw.githubusercontent.com/ilnurgumerov777-cloud/gum-media/28e794cc1fabd176dc844fc41c8a042bb96a65d1/remax-ca09-cc-20261216-final/06.png",
+      "sha256": "c8243050b45943cdc7ae60c0ae454703d8303288e3ec1266f79ac50a287a0f43",
+      "bytes": 1936576,
+      "width": 1086,
+      "height": 1448
+    }
+  ]
+}
