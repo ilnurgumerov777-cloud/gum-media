@@ -1,0 +1,37 @@
+{
+  "sku": "RP-U120-CL",
+  "images": [
+    {
+      "name": "01.png",
+      "url": "https://raw.githubusercontent.com/ilnurgumerov777-cloud/gum-media/7ef5d73ba688f2956b2aba7a5a03ca3bf26f8b3e/remax-rp-u120-cl-20261216-logo/01.png",
+      "sha256": "5adafe50141e80fa0efd1009f45e8f5788bff51bd125a74f4487f6c080795493",
+      "bytes": 1761857,
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "name": "02.png",
+      "url": "https://raw.githubusercontent.com/ilnurgumerov777-cloud/gum-media/7ef5d73ba688f2956b2aba7a5a03ca3bf26f8b3e/remax-rp-u120-cl-20261216-logo/02.png",
+      "sha256": "2b8a597bb1d337df5f764c42124c39fd6885e7c58d6ee3c44eb0382358f8f417",
+      "bytes": 1590029,
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "name": "03.png",
+      "url": "https://raw.githubusercontent.com/ilnurgumerov777-cloud/gum-media/7ef5d73ba688f2956b2aba7a5a03ca3bf26f8b3e/remax-rp-u120-cl-20261216-logo/03.png",
+      "sha256": "2cd903304e27b5be4e37eb753d69f119fa2e3ce5c8c9525d96c9bafd86e1dd94",
+      "bytes": 1778291,
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "name": "04.png",
+      "url": "https://raw.githubusercontent.com/ilnurgumerov777-cloud/gum-media/7ef5d73ba688f2956b2aba7a5a03ca3bf26f8b3e/remax-rp-u120-cl-20261216-logo/04.png",
+      "sha256": "d6e9fd24b5309d7f98bebd9c46a1cce6a992243df2f444bbb6a229cc46efa69a",
+      "bytes": 1709312,
+      "width": 1086,
+      "height": 1448
+    }
+  ]
+}
