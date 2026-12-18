@@ -1,0 +1,21 @@
+{
+  "sku": "JFX08 JFX10",
+  "images": [
+    {
+      "name": "01.png",
+      "url": "https://raw.githubusercontent.com/ilnurgumerov777-cloud/gum-media/16c9905429c7de0ee87461cae4ec68585626caef/fyj44-jfx08-20261218/01.png",
+      "sha256": "d5579fb9578dc293e2ab06f284d760c5644f686733e7b574035322f7dd417c12",
+      "bytes": 2479649,
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "name": "02.png",
+      "url": "https://raw.githubusercontent.com/ilnurgumerov777-cloud/gum-media/16c9905429c7de0ee87461cae4ec68585626caef/fyj44-jfx08-20261218/02.png",
+      "sha256": "18c1646bf90b99834560b5448a3b7083c19575d6e280349a9f9c32b8ff668861",
+      "bytes": 1939467,
+      "width": 1086,
+      "height": 1448
+    }
+  ]
+}
